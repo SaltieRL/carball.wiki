@@ -1,0 +1,2 @@
+## Overview
+Before working with the replay data, it must be decompiled. The easiest way to do this is through the `carball.decompile_replay()` method, which has only one required parameter - the replay path. The return value is the replay's JSON file (from the rattletrap), and it may be used to initialise the Game object to [perform the analysis](https://github.com/SaltieRL/carball/wiki/Analysing-a-Replay).
