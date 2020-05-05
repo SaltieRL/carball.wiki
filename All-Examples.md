@@ -1,5 +1,3 @@
-# All Examples (Reference)
-
 ## Decompile a Replay
 ```Python
 from carball import decompile_replay
