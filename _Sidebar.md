@@ -4,4 +4,3 @@
 * General Information
   * [Data Frame](https://github.com/SaltieRL/carball/wiki/data_frame)
   * [Working with File Paths](https://github.com/SaltieRL/carball/wiki/Working-with-File-Paths)
-* [All Examples](https://github.com/SaltieRL/carball/wiki/All-Examples)
