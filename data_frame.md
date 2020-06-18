@@ -49,9 +49,6 @@ Each subheading is the primary column heading, and each row is the secondary col
 	pos_x
 	pos_y
 	pos_z
-	rot_x
-	rot_y
-	rot_z
 	vel_x
 	vel_y
 	vel_z
@@ -61,20 +58,19 @@ Each subheading is the primary column heading, and each row is the secondary col
 	throttle
 	steer
 	handbrake
+	rot_x
+	rot_y
+	rot_z
 	ball_cam
 	boost
 	boost_active
 	jump_active
 	dodge_active
 	double_jump_active
-	boost_collect
 #### ball
 	pos_x
 	pos_y
 	pos_z
-	rot_x
-	rot_y
-	rot_z
 	vel_x
 	vel_y
 	vel_z
@@ -82,6 +78,9 @@ Each subheading is the primary column heading, and each row is the secondary col
 	ang_vel_y
 	ang_vel_z
 	hit_team_no
+	rot_x
+	rot_y
+	rot_z
 #### game
 	time
 	delta
@@ -90,3 +89,5 @@ Each subheading is the primary column heading, and each row is the secondary col
 	is_overtime
 	ball_has_been_hit
 	goal_number
+#### Player
+	boost_collect
